@@ -18,4 +18,4 @@ image_features = extract_features(image)
 if image_features is not None:
     image_features = scaler.transform([image_features])
     response = model.predict(image_features)
-    print(f'The Image is {"Real" if response == 0 else "AI Generated"}')
+    print(f'It is a  {"Dog" if response == 0 else "Cat"}')

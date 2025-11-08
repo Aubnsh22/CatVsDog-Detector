@@ -23,7 +23,7 @@ def index():
             if features is not None:
                 scaled_features = scaler.transform([features])
                 response = model.predict(scaled_features)
-                result = "REAL" if response == 0 else "Not Real"
+                result = "🐕 DOG" if response == 0 else "🐱 CAT"
             else:
                 result = "Image Cant Be Processed, Use Another One (: "
             
